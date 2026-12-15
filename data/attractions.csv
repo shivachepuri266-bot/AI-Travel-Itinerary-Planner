@@ -1,0 +1,16 @@
+city,attraction,type,entry_fee,visit_hours,open_days
+Chennai,Marina Beach,Beach,0,2,All Days
+Chennai,Fort St George,Historical,15,2,Monday-Saturday
+Chennai,Guindy National Park,Nature,20,3,All Days
+Bengaluru,Lalbagh Botanical Garden,Garden,50,2,All Days
+Bengaluru,Bangalore Palace,Historical,230,2,All Days
+Hyderabad,Charminar,Historical,25,1,All Days
+Hyderabad,Golconda Fort,Historical,25,3,All Days
+Mumbai,Gateway of India,Historical,0,1,All Days
+Mumbai,Marine Drive,Beach,0,2,All Days
+Delhi,India Gate,Historical,0,1,All Days
+Delhi,Qutub Minar,Historical,40,2,All Days
+Agra,Taj Mahal,Historical,50,3,All Days
+Jaipur,Hawa Mahal,Historical,50,2,All Days
+Mysuru,Mysore Palace,Historical,100,2,All Days
+Kochi,Fort Kochi,Beach,0,2,All Days
